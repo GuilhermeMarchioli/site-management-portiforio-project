@@ -1,0 +1,281 @@
+@charset "Utf-8";
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --color_darkback: #1F2937;
+    --color_back1: #E5E7EB;
+    --logo_text: #F9FAF8;
+    --text_1: #F9FAF8;
+    --text_2: #E5E7EB;
+    --text_3: #1F2937;
+    --text_4: #1F2937;
+    --button_background: #3882F6;
+}
+
+* {
+    overflow-x: hidden;
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: 'Roboto';
+}
+
+body {
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    scrollbar-color: #73779c;
+    scroll-behavior: smooth;
+    display: flex;
+    flex-direction: column;
+    justify-items: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-flow: column;
+    align-content: center;
+    overflow-x: hidden;
+}
+
+main {
+    width: 100%;
+}
+
+/* STYLE HEADER */
+
+header {
+    width: 100%;
+    padding: 10px;
+    background-color: #1F2937;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-items: center;
+    justify-content: space-between;
+
+}
+
+header h2 {
+    color: var(--logo_text);
+    font-size: 24px;
+    padding: 15px;
+    margin-left: 150px;
+    transition-duration: 1s;
+}
+
+header h2:hover {
+    font-size: 26px;
+    cursor: pointer;
+}
+
+header nav {
+    display: flex;
+    flex-direction: row;
+    flex-flow: nowrap;
+    align-items: center;
+    justify-items: center;
+    padding: 20px;
+    margin-right: 150px;
+}
+
+header > nav a {
+    color: var(--text_2);
+    text-decoration: none;
+    margin: 15px;
+    transition-duration: 0.5s;
+}
+
+header > nav a:hover {
+    color: var(--logo_text);
+    font-size: 18px;
+    border-bottom: solid var(--color_back1);
+}
+
+/* SECTION HERO STYLE */
+section#hero {
+    width: 100%;
+    margin: auto; 
+    background-color: var(--color_darkback);
+    padding: 160px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-flow: nowrap;
+}
+
+section#hero article {
+    width: 450px;
+    color: var(--text_1);
+}
+
+section#hero article h1 {
+    font-size: 48px;
+}
+
+section#hero article p {
+    color: lightgray;
+    line-height: 1.3;
+    padding: 15px;
+}
+
+section#hero > div {
+    width: 500px;
+    background-color: rgb(111, 116, 124);
+    padding: 100px;
+    text-align: center;
+    color: var(--text_1);
+}
+
+section#hero article > button {
+    padding: 8px 40px;
+    background-color: var(--button_background);
+    color: var(--text_2);
+    border: none;
+    border-radius: 10px;
+    transition-duration: 0.7s;
+}
+
+section#hero article > button:hover {
+    zoom: 108%;
+    background-color: #22519e;
+    cursor: pointer;
+}
+
+section#hero article > button > a {
+    color: var(--text_1);
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+/* SECTION RANDOM */
+section#random {
+    text-align: center;
+    width: 100%;
+    padding: 15px;
+}
+
+section#random > h1 {
+    color: var(--text_3);
+    font-size: 36px;
+    font-weight: bolder;
+    padding: 20px;
+}
+
+section#random article {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-flow: wrap;
+}
+
+section#random article aside {
+    max-width: 200px;
+    margin: 18px;
+    transition-duration: 1s;
+}
+
+section#random article aside:hover {
+    zoom: 108%;
+    padding-bottom: 20px;
+    border-bottom: solid var(--button_background);
+}
+
+section#random article aside div {
+    width: 175px;
+    height: 175px;
+    border: solid var(--button_background) 5px;
+    border-radius: 20px;
+    margin: 5px;
+}
+
+section#random article aside p {
+    color: var(--text_4);
+}
+
+/* SECTION QUOTE */
+section#quote {
+    padding: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 100%;
+    text-align: justify;
+    background-color: #e5e7eb;
+}
+
+section#quote h2 {
+    font-size: 25px;
+    width: 750px;
+    text-align: justify;
+    flex-flow: wrap;
+    color: var(--text_3);
+    font-weight: normal;
+    font-style: italic;
+}
+
+section#quote strong {
+    width: 50%;
+    text-align: end;
+    margin: 20px;
+}
+
+/* Call to action button */
+section#call-to-action {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 60px;
+}
+
+section#call-to-action article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--button_background);
+    padding: 35px;
+    color: var(--text_2);
+    width: 800px;
+    border-radius: 5px;
+}
+
+section#call-to-action button {
+    margin: 10px;
+    margin-right: 20px;
+    padding: 5px 35px;
+    border-radius: 10px;
+    border: solid var(--text_2);
+    background-color: var(--button_background);
+    color: var(--text_2);
+    transition-duration: 0.8s;
+}
+
+section#call-to-action button a {
+    color: var(--text_2);
+    text-decoration: none;
+    font-weight: bold;
+    transition-duration: 1s;
+}
+
+section#call-to-action button:hover {
+    zoom: 108%;
+    background-color: var(--text_2);
+    color: var(--button_background);
+    cursor: pointer;
+}
+
+section#call-to-action button:hover a {
+    color: var(--button_background);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    width: 100%;
+    background-color: var(--color_darkback);
+    padding: 40px;
+    color: var(--text_2);
+}
