@@ -313,31 +313,112 @@ footer {
 
 
 /* OTHER PAGE STYLESSHEET */
-main#plan h1 {
+main#plan div {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    margin: auto;
+}
+main#plan > h1 {
     text-align: center;
     padding: 40px;
     padding-bottom: 10px;
+    color: var(--text_4);
 }
 
 main#plan p {
     text-align: center;
     padding: 10px;
+    color: rgb(155, 153, 153);
 }
 
 main#plan table {
     margin: auto;
-    width: 90%;
     table-layout: fixed;
     border-collapse: collapse;
     margin-top: 80px;
+    margin-bottom: 150px;
+}
+
+main#plan table th h1 {
+    font-size: 2.5em;
+    font-weight: bolder;
+    padding: 0px;
+}
+
+main#plan table th h2 {
+    font-size: 1em;
+    color: var(--button_background);
+}
+
+main#plan table th p {
+    font-size: 0.9em;
+    font-weight: bold;
+    color: rgb(109, 109, 109);
+    padding-bottom: 65px;
 }
 
 main#plan table th, td {
     padding: 15px;
     text-align: center;
+    transition-duration: 1s;
 }
 
-main#plan table tr {
+main#plan table tr.border {
     border-bottom: solid 1px lightgrey;
 }
 
+    table td button {
+    padding: 5px 15px;
+    border-radius: 10px;
+    background-color: transparent;
+    border: none;
+    color: var(--button_background);
+    font-weight: bolder;
+    font-size: 0.95em;
+    border-bottom: none;
+    width: 100%;
+    height: 100%;
+    transition-duration: 1s;
+}
+
+table td button:hover {
+    zoom: 108%;
+    background-color: var(--button_background);
+    color: white;
+    cursor: pointer;
+}
+
+#buttonpopular:hover {
+    background-color: transparent;
+}
+
+table th:nth-child(4) {
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+
+table td:nth-child(4),
+table th:nth-child(4) {
+    background-color: #121826;
+    color: var(--text_2);
+    font-weight: bold;
+    border-bottom: solid 1px rgb(6, 2, 20);
+}
+
+#popular {
+    background-color: #7d4f1e;
+    color: var(--text_2);
+        border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border: none;
+}
+
+#buttonpopular {
+    color: var(--text_2)- !important;
+}
+
+table th:hover {
+    zoom: 120%;
+}
